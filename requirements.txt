@@ -1,13 +1,7 @@
 fastapi
 uvicorn[standard]
-pandas
-numpy
-joblib
-# IMPORTANT: pin scikit-learn to the EXACT version you trained the .pkl files with.
-# Check locally with:  pip show scikit-learn   then replace the line below, e.g. scikit-learn==1.5.2
-scikit-learn
-# If your pipeline uses any of these, uncomment them (and pin the same versions):
-# xgboost
-# lightgbm
-# imbalanced-learn
-# category_encoders
+pandas==3.1.1
+numpy==2.5.5
+joblib==1.6.0
+scikit-learn==1.9.1
+xgboost==3.4.1
